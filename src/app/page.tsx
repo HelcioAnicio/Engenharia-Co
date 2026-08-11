@@ -37,7 +37,7 @@ const WHY_US = [
   {
     icon: FiShield,
     title: "Responsabilidade técnica de verdade",
-    description: "CREA ativo e ART em toda entrega — não terceirizamos a assinatura.",
+    description: "CREA ativo e ART em toda entrega: não terceirizamos a assinatura.",
   },
   {
     icon: FiCheckCircle,
@@ -85,7 +85,7 @@ export default function HomePage() {
               Engenharia com responsabilidade técnica
             </span>
             <h1 className="font-heading text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
-              Projetos de engenharia que saem do papel — no prazo, na norma e no orçamento.
+              Projetos de engenharia que saem do papel no prazo, na norma e no orçamento.
             </h1>
             <p className="mt-6 max-w-2xl border-l-2 border-accent py-1 pl-5 text-lg leading-relaxed text-white/85">
               Da concepção ao &ldquo;as built&rdquo;, entregamos projetos, laudos e gerenciamento de obras com CREA
@@ -121,7 +121,7 @@ export default function HomePage() {
             />
             <p className="max-w-md text-sm leading-relaxed text-ink-muted">
               Reunimos projeto, consultoria e execução sob a mesma responsabilidade técnica. Você fala com um
-              interlocutor — não coordena cinco fornecedores.
+              interlocutor, e não precisa coordenar cinco fornecedores.
             </p>
           </div>
           <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
@@ -289,7 +289,7 @@ export default function HomePage() {
               Tem um projeto em mente? Vamos conversar.
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/75">
-              Envie o escopo — mesmo que ainda esteja no rascunho. Você recebe uma primeira orientação técnica sem
+              Envie o escopo, mesmo que ainda esteja no rascunho. Você recebe uma primeira orientação técnica sem
               compromisso.
             </p>
           </div>

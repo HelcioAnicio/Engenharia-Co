@@ -42,7 +42,7 @@ export function ContactForm() {
 
     setStatus("loading");
     formData.append("access_key", accessKey);
-    formData.append("subject", "Nova solicitação de orçamento — site institucional");
+    formData.append("subject", "Nova solicitação de orçamento: site institucional");
 
     try {
       const response = await fetch("https://api.web3forms.com/submit", {

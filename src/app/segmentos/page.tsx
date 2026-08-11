@@ -8,7 +8,7 @@ import { site } from "@/data/site";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: `Segmentos Atendidos | Engenharia para Indústria, Comércio e Obras — ${site.name}`,
+  title: `Segmentos Atendidos | Engenharia para Indústria, Comércio e Obras | ${site.name}`,
   description: "Conheça os segmentos que atendemos: industrial, comercial, residencial, setor público e agroindústria.",
   path: "/segmentos",
 });
@@ -47,7 +47,7 @@ export default function SegmentosPage() {
             Seu segmento não está aqui?
           </h2>
           <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-ink-muted">
-            Fale com a gente — atendemos outros segmentos mediante análise técnica do escopo.
+            Fale com a gente: atendemos outros segmentos mediante análise técnica do escopo.
           </p>
           <div className="mt-8">
             <Button href="/contato" size="lg">

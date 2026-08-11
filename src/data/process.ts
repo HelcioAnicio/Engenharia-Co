@@ -13,7 +13,7 @@ export const PROCESS_STEPS = [
     description:
       "Escopo detalhado, prazo e valor fechado. Você aprova antes de começar.",
     detail:
-      "Escopo, cronograma e valor claros, sem letras miúdas — você sabe exatamente o que está contratando.",
+      "Escopo, cronograma e valor claros, sem letras miúdas: você sabe exatamente o que está contratando.",
   },
   {
     number: "03",
@@ -21,7 +21,7 @@ export const PROCESS_STEPS = [
     description:
       "Projeto ou laudo com marcos de validação para não haver surpresa no fim.",
     detail:
-      "Trabalhamos com pontos de validação intermediários, para ajustar rota antes da entrega final — não depois dela.",
+      "Trabalhamos com pontos de validação intermediários, para ajustar rota antes da entrega final, não depois dela.",
   },
   {
     number: "04",

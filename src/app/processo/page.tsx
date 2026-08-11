@@ -8,7 +8,7 @@ import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
   title: `Como Trabalhamos | ${site.name}`,
-  description: "Sem caixa-preta: veja as seis etapas do nosso processo, do diagnóstico à entrega com ART registrada.",
+  description: "Sem caixa preta: veja as seis etapas do nosso processo, do diagnóstico à entrega com ART registrada.",
   path: "/processo",
 });
 
@@ -24,7 +24,7 @@ export default function ProcessoPage() {
               Como trabalhamos
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-ink-muted">
-              Sem caixa-preta. Você sabe em que etapa o projeto está, o que vem a seguir e quando.
+              Sem caixa preta. Você sabe em que etapa o projeto está, o que vem a seguir e quando.
             </p>
           </div>
         </Container>

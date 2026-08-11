@@ -14,7 +14,7 @@ export const TESTIMONIALS = [
   {
     quote:
       "O laudo geotécnico foi aprovado de primeira na prefeitura. Depois de um processo travado com outro fornecedor, foi um alívio ter clareza técnica desde a primeira reunião.",
-    author: "Sócia-diretora",
+    author: "Sócia e diretora",
     role: "Incorporadora residencial",
   },
 ] as const;

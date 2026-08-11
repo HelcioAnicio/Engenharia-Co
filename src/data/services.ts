@@ -102,7 +102,7 @@ export const SERVICES: Service[] = [
       {
         title: "Levantamento de requisitos",
         description:
-          "Entendimento do objetivo do laudo — regularização, perícia, due diligence — e do escopo necessário.",
+          "Entendimento do objetivo do laudo (regularização, perícia, due diligence) e do escopo necessário.",
       },
       {
         title: "Vistoria técnica in loco",
@@ -156,7 +156,7 @@ export const SERVICES: Service[] = [
     icon: "hardhat",
     image: "craneConstruction",
     deliverables: [
-      "Planejamento físico-financeiro da obra",
+      "Planejamento físico e financeiro da obra",
       "Fiscalização técnica de execução",
       "Controle de cronograma e custos",
       "Gestão de fornecedores e empreiteiros",
@@ -166,7 +166,7 @@ export const SERVICES: Service[] = [
       {
         title: "Diagnóstico e planejamento",
         description:
-          "Análise do projeto executivo e elaboração do cronograma físico-financeiro da obra.",
+          "Análise do projeto executivo e elaboração do cronograma físico e financeiro da obra.",
       },
       {
         title: "Estruturação da fiscalização",

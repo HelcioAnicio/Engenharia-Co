@@ -19,7 +19,7 @@ export const SEGMENTS: Segment[] = [
     slug: "comercial-e-corporativo",
     name: "Comercial e corporativo",
     description:
-      "Retail, escritórios e edifícios comerciais — projetos e gerenciamento com foco em prazo de abertura e experiência do usuário final.",
+      "Retail, escritórios e edifícios comerciais: projetos e gerenciamento com foco em prazo de abertura e experiência do usuário final.",
     image: "officeTower",
   },
   {
