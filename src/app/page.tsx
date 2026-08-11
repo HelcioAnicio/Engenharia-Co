@@ -60,29 +60,34 @@ export default function HomePage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative overflow-hidden border-b border-border bg-surface">
+      <section className="relative overflow-hidden border-b border-border bg-primary">
         <div className="absolute inset-0">
-          <UnsplashImage
-            photo="heroConstruction"
-            alt=""
-            fill
-            sourceWidth={2000}
-            priority
-            className="object-cover opacity-[0.16]"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-surface via-surface/95 to-surface/70" />
-          <div className="technical-grid-bg-dark absolute inset-0 [mask-image:radial-gradient(ellipse_60%_50%_at_30%_20%,#000_60%,transparent_100%)]" />
+          <video
+            className="h-full w-full object-cover"
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="auto"
+            poster="/videos/hero-construction-poster.jpg"
+          >
+            <source src="/videos/hero-construction.webm" type="video/webm" />
+            <source src="/videos/hero-construction.mp4" type="video/mp4" />
+          </video>
+          <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/70 to-primary/40" />
+          <div className="absolute inset-0 bg-primary/20" />
+          <div className="technical-grid-bg-dark absolute inset-0 opacity-40 [mask-image:radial-gradient(ellipse_60%_50%_at_30%_20%,#000_60%,transparent_100%)]" />
         </div>
         <Container className="relative py-20 sm:py-28 lg:py-32">
-          <div className="max-w-3xl">
-            <span className="mb-6 inline-flex items-center gap-2 rounded-sm border border-accent/25 bg-accent/10 px-3 py-1.5 text-xs font-bold uppercase tracking-widest text-accent-dark">
+          <div className="max-w-3xl rounded-md border border-white/15 bg-white/10 p-8 shadow-2xl backdrop-blur-xl sm:p-10">
+            <span className="mb-6 inline-flex items-center gap-2 rounded-sm border border-accent/40 bg-accent/15 px-3 py-1.5 text-xs font-bold uppercase tracking-widest text-accent">
               <FiShield aria-hidden />
               Engenharia com responsabilidade técnica
             </span>
-            <h1 className="font-heading text-4xl font-bold leading-tight tracking-tight text-primary sm:text-5xl lg:text-6xl">
+            <h1 className="font-heading text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
               Projetos de engenharia que saem do papel — no prazo, na norma e no orçamento.
             </h1>
-            <p className="mt-6 max-w-2xl border-l-2 border-primary py-1 pl-5 text-lg leading-relaxed text-ink-muted">
+            <p className="mt-6 max-w-2xl border-l-2 border-accent py-1 pl-5 text-lg leading-relaxed text-white/85">
               Da concepção ao &ldquo;as built&rdquo;, entregamos projetos, laudos e gerenciamento de obras com CREA
               ativo, ART em cada entrega e compromisso com as normas ABNT.
             </p>
@@ -90,7 +95,13 @@ export default function HomePage() {
               <Button href="/contato" size="lg" icon={<FiArrowRight aria-hidden />}>
                 Solicitar Orçamento
               </Button>
-              <Button href="/projetos" variant="outline" size="lg" icon={<FiArrowDown aria-hidden />}>
+              <Button
+                href="/projetos"
+                variant="outline"
+                size="lg"
+                icon={<FiArrowDown aria-hidden />}
+                className="border-white/40 text-white hover:border-white hover:bg-white/10"
+              >
                 Ver Projetos
               </Button>
             </div>
