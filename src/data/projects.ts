@@ -51,7 +51,7 @@ export const PROJECTS: ProjectCase[] = [
   },
   {
     slug: "torre-corporativa-porto-alegre",
-    title: "Torre Corporativa — Compatibilização e Reforço Estrutural",
+    title: "Torre Corporativa: Compatibilização e Reforço Estrutural",
     client: "Incorporadora comercial",
     location: "Porto Alegre – RS",
     year: "2023",

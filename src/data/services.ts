@@ -102,7 +102,7 @@ export const SERVICES: Service[] = [
       {
         title: "Levantamento de requisitos",
         description:
-          "Entendimento do objetivo do laudo — regularização, perícia, due diligence — e do escopo necessário.",
+          "Entendimento do objetivo do laudo (regularização, perícia, due diligence) e do escopo necessário.",
       },
       {
         title: "Vistoria técnica in loco",

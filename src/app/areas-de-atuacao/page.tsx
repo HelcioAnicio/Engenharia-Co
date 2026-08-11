@@ -7,8 +7,8 @@ import { site } from "@/data/site";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: `Áreas de Atuação | Engenharia — ${site.name}`,
-  description: "Projetos, consultoria e laudos, e gerenciamento de obras — conheça as áreas de atuação da nossa equipe de engenharia.",
+  title: `Áreas de Atuação | Engenharia | ${site.name}`,
+  description: "Projetos, consultoria e laudos, e gerenciamento de obras: conheça as áreas de atuação da nossa equipe de engenharia.",
   path: "/areas-de-atuacao",
 });
 
@@ -24,7 +24,7 @@ export default function AreasDeAtuacaoPage() {
               Áreas de atuação
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-ink-muted">
-              Cobrimos o ciclo completo do seu projeto de engenharia — do estudo inicial ao acompanhamento da obra.
+              Cobrimos o ciclo completo do seu projeto de engenharia, do estudo inicial ao acompanhamento da obra.
               Escolha a área ou fale com a gente para entender o que seu projeto precisa.
             </p>
           </div>

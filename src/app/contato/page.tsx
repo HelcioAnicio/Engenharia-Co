@@ -8,7 +8,7 @@ import { site } from "@/data/site";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: `Contato e Orçamento | ${site.name} — Engenharia em ${site.city}`,
+  title: `Contato e Orçamento | ${site.name} | Engenharia em ${site.city}`,
   description: "Solicite um orçamento de projeto, laudo ou gerenciamento de obra. Retorno de um engenheiro em até 1 dia útil.",
   path: "/contato",
 });
@@ -27,7 +27,7 @@ export default function ContatoPage() {
               Vamos tirar seu projeto do papel
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-ink-muted">
-              Conte o que você precisa — mesmo que o escopo ainda esteja no rascunho. Um engenheiro analisa e retorna
+              Conte o que você precisa, mesmo que o escopo ainda esteja no rascunho. Um engenheiro analisa e retorna
               com uma primeira orientação em até 1 dia útil.
             </p>
           </div>
@@ -62,7 +62,7 @@ export default function ContatoPage() {
                   <li className="flex items-start gap-3">
                     <FiMapPin className="mt-0.5 shrink-0 text-primary" aria-hidden />
                     <span>
-                      {site.address.street}, {site.address.district} <br /> {site.address.cityState} —{" "}
+                      {site.address.street}, {site.address.district} <br /> {site.address.cityState},{" "}
                       {site.address.zip}
                     </span>
                   </li>
@@ -75,7 +75,7 @@ export default function ContatoPage() {
 
               <div className="h-64 overflow-hidden border border-border">
                 <iframe
-                  title={`Mapa — ${site.name}`}
+                  title={`Mapa de ${site.name}`}
                   src={`https://www.google.com/maps?q=${encodeURIComponent(fullAddress)}&output=embed`}
                   className="h-full w-full"
                   loading="lazy"

@@ -85,7 +85,7 @@ export default async function ProjectCasePage(props: PageProps<"/projetos/[slug]
                 key={photo + index}
                 className={`relative h-64 overflow-hidden border border-border ${index === 0 ? "sm:col-span-2 sm:h-96" : ""}`}
               >
-                <UnsplashImage photo={photo} alt={`${project.title} — imagem ${index + 1}`} fill sourceWidth={1000} className="object-cover" />
+                <UnsplashImage photo={photo} alt={`${project.title}, imagem ${index + 1}`} fill sourceWidth={1000} className="object-cover" />
               </div>
             ))}
           </div>
@@ -119,7 +119,7 @@ export default async function ProjectCasePage(props: PageProps<"/projetos/[slug]
                 </blockquote>
                 <figcaption className="mt-4 text-sm">
                   <span className="font-bold text-primary">{project.testimonial.author}</span>
-                  <span className="text-secondary"> — {project.testimonial.role}</span>
+                  <span className="text-secondary">, {project.testimonial.role}</span>
                 </figcaption>
               </figure>
             )}

@@ -29,7 +29,7 @@ export function CareersForm() {
 
     setStatus("loading");
     formData.append("access_key", accessKey);
-    formData.append("subject", "Nova candidatura — Trabalhe Conosco");
+    formData.append("subject", "Nova candidatura: Trabalhe Conosco");
 
     try {
       const response = await fetch("https://api.web3forms.com/submit", { method: "POST", body: formData });

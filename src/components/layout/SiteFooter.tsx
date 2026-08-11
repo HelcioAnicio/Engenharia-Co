@@ -90,7 +90,7 @@ export function SiteFooter() {
               <li className="flex items-start gap-2.5">
                 <FiMapPin className="mt-0.5 shrink-0" aria-hidden />
                 <span>
-                  {site.address.street}, {site.address.district} <br /> {site.address.cityState} — {site.address.zip}
+                  {site.address.street}, {site.address.district} <br /> {site.address.cityState}, {site.address.zip}
                 </span>
               </li>
               <li className="flex items-center gap-2.5">

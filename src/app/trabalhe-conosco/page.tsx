@@ -16,7 +16,7 @@ const CULTURE = [
   {
     icon: FiTarget,
     title: "Responsabilidade em primeiro lugar",
-    description: "Quem assina o projeto acompanha o projeto — do escopo à entrega.",
+    description: "Quem assina o projeto acompanha o projeto, do escopo à entrega.",
   },
   {
     icon: FiTrendingUp,
@@ -26,7 +26,7 @@ const CULTURE = [
   {
     icon: FiUsers,
     title: "Times multidisciplinares",
-    description: "Projeto, consultoria e obra trabalham juntos — não em silos separados.",
+    description: "Projeto, consultoria e obra trabalham juntos, e não em silos separados.",
   },
 ];
 
@@ -70,7 +70,7 @@ export default function TrabalheConoscoPage() {
           <div className="mx-auto max-w-2xl">
             <h2 className="mb-2 font-heading text-2xl font-bold text-primary">Vagas abertas</h2>
             <p className="mb-8 text-sm leading-relaxed text-ink-muted">
-              No momento não temos vagas abertas, mas você pode enviar seu currículo — avaliamos candidaturas
+              No momento não temos vagas abertas, mas você pode enviar seu currículo: avaliamos candidaturas
               espontâneas para futuras posições.
             </p>
             <div className="border border-border bg-white p-6 sm:p-10">

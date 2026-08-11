@@ -22,7 +22,7 @@ export default function PoliticaDePrivacidadePage() {
             <p className="mt-4 text-xs text-secondary">Última atualização: {new Date().toLocaleDateString("pt-BR")}</p>
 
             <div className="mt-8 border-l-2 border-accent bg-surface-alt p-5 text-sm leading-relaxed text-ink-muted">
-              Este texto é um rascunho de estrutura em conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei
+              Este texto é um rascunho de estrutura em conformidade com a Lei Geral de Proteção de Dados (LGPD, Lei
               nº 13.709/2018) e precisa de revisão jurídica antes de publicação definitiva.
             </div>
 

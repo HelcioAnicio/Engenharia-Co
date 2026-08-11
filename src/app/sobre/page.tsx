@@ -36,7 +36,7 @@ export default function SobrePage() {
             <p className="mt-6 text-lg leading-relaxed text-ink-muted">
               A {site.name} nasceu em {site.foundedYear} em {site.city} para resolver um problema que todo cliente de
               engenharia conhece: projeto atrasado, fora da norma ou entregue sem quem se responsabilize por ele.
-              Fazemos o oposto — cada entrega tem responsável técnico, prazo definido e conformidade legal.
+              Fazemos o oposto: cada entrega tem responsável técnico, prazo definido e conformidade legal.
             </p>
           </div>
         </Container>
@@ -48,15 +48,15 @@ export default function SobrePage() {
             <div>
               <h2 className="mb-6 font-heading text-2xl font-bold text-primary sm:text-3xl">Nossa história</h2>
               <p className="text-base leading-relaxed text-ink-muted">
-                Começamos como um escritório de projetos estruturais e crescemos para atender o ciclo completo —
-                projeto, consultoria e gerenciamento — sempre com a mesma exigência técnica. Ao longo de{" "}
+                Começamos como um escritório de projetos estruturais e crescemos para atender o ciclo completo:
+                projeto, consultoria e gerenciamento, sempre com a mesma exigência técnica. Ao longo de{" "}
                 {site.stats.years} anos, acompanhamos {site.stats.projects} projetos e mais de {site.stats.worksValue}{" "}
                 em obras, sem abrir mão de um princípio simples: toda entrega sai com responsável técnico definido.
               </p>
               <p className="mt-4 text-base leading-relaxed text-ink-muted">
                 Hoje atendemos clientes industriais, comerciais, residenciais, do setor público e do agronegócio na
                 região da {site.region} e em todo o {site.state}, com uma equipe multidisciplinar que resolve as
-                interfaces entre as diferentes áreas da engenharia — para que você não precise fazer isso sozinho.
+                interfaces entre as diferentes áreas da engenharia, para que você não precise fazer isso sozinho.
               </p>
             </div>
             <div className="relative h-80 overflow-hidden border border-border sm:h-96">
