@@ -85,7 +85,7 @@ export default function HomePage() {
               Engenharia com responsabilidade técnica
             </span>
             <h1 className="font-heading text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
-              Projetos de engenharia que saem do papel no prazo, na norma e no orçamento.
+              Projetos de engenharia que saem do papel no prazo.
             </h1>
             <p className="mt-6 max-w-2xl border-l-2 border-accent py-1 pl-5 text-lg leading-relaxed text-white/85">
               Da concepção ao &ldquo;as built&rdquo;, entregamos projetos, laudos e gerenciamento de obras com CREA
