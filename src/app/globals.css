@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Brand palette — "Precisão Técnica": navy institucional + laranja de segurança */
+  --color-primary: #0a2540;
+  --color-primary-dark: #000f22;
+  --color-primary-light: #14355c;
+  --color-secondary: #4e6073;
+  --color-secondary-light: #7c8ba0;
+  --color-accent: #f15900;
+  --color-accent-dark: #c94700;
+  --color-surface: #f7fafd;
+  --color-surface-alt: #eef2f6;
+  --color-surface-card: #ffffff;
+  --color-border: #d8dee6;
+  --color-border-dark: #26405f;
+  --color-ink: #181c1e;
+  --color-ink-muted: #43474d;
+  --color-success: #1a7d3a;
+
+  --font-heading: var(--font-montserrat), "Montserrat", sans-serif;
+  --font-body: var(--font-inter), "Inter", sans-serif;
+
+  --container-max: 1280px;
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+}
+
+::selection {
+  background: var(--color-accent);
+  color: #ffffff;
+}
+
+.technical-grid-bg {
+  background-image: linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0.06) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.technical-grid-bg-dark {
+  background-image: linear-gradient(
+      to right,
+      rgba(10, 37, 64, 0.06) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgba(10, 37, 64, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
