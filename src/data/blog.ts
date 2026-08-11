@@ -83,7 +83,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "erros-que-atrasam-aprovacao-projeto-prefeitura",
     title: "5 erros que atrasam a aprovação do seu projeto na prefeitura",
     category: "Projetos",
-    excerpt: "Os motivos mais comuns de indeferimento e como evitá-los.",
+    excerpt: "Os motivos mais comuns de indeferimento e como evitar cada um deles.",
     readingTime: "5 min",
     date: "2026-02-24",
     image: "blueprintsTable",
@@ -135,7 +135,7 @@ export const BLOG_POSTS: BlogPost[] = [
     image: "concreteStructure",
     keyword: "compatibilização de projetos",
     intro:
-      "Uma viga no lugar exato onde deveria passar uma tubulação. Um duto de ar-condicionado que não cabe no espaço reservado para ele no forro. Esses conflitos, quando descobertos no papel, custam uma reunião. Quando descobertos na obra, custam demolição, retrabalho e semanas de atraso.",
+      "Uma viga no lugar exato onde deveria passar uma tubulação. Um duto de ar condicionado que não cabe no espaço reservado para ele no forro. Esses conflitos, quando descobertos no papel, custam uma reunião. Quando descobertos na obra, custam demolição, retrabalho e semanas de atraso.",
     sections: [
       {
         heading: "O que é compatibilização de projetos",
@@ -370,7 +370,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "O que muda na relação com a construtora",
         paragraphs: [
-          "Contra-intuitivamente, boas construtoras costumam preferir obras com fiscalização técnica presente: decisões de campo são validadas rapidamente por um interlocutor técnico, sem depender do cliente decidir sozinho ou de trocas de e-mail lentas.",
+          "Contraintuitivamente, boas construtoras costumam preferir obras com fiscalização técnica presente: decisões de campo são validadas rapidamente por um interlocutor técnico, sem depender do cliente decidir sozinho ou de trocas de email lentas.",
         ],
       },
     ],

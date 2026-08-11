@@ -23,7 +23,7 @@ export function CareersForm() {
     if (!accessKey) {
       console.warn("NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY não configurada.");
       setStatus("error");
-      setErrorMessage("Formulário ainda não configurado para envio. Escreva para o e-mail de contato enquanto isso.");
+      setErrorMessage("Formulário ainda não configurado para envio. Escreva para o email de contato enquanto isso.");
       return;
     }
 

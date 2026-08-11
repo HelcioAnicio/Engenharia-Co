@@ -31,7 +31,7 @@ export default function PoliticaDePrivacidadePage() {
                 <h2 className="mb-2 font-heading text-lg font-bold text-primary">1. Quais dados coletamos</h2>
                 <p>
                   Coletamos os dados fornecidos voluntariamente em nossos formulários de contato, orçamento e
-                  trabalhe conosco (nome, e-mail, telefone, empresa e informações do projeto), além de dados de
+                  trabalhe conosco (nome, email, telefone, empresa e informações do projeto), além de dados de
                   navegação coletados por cookies e ferramentas de análise de uso do site.
                 </p>
               </section>
@@ -71,7 +71,7 @@ export default function PoliticaDePrivacidadePage() {
               <section>
                 <h2 className="mb-2 font-heading text-lg font-bold text-primary">6. Contato do encarregado (DPO)</h2>
                 <p>
-                  Para exercer seus direitos ou esclarecer dúvidas sobre esta política, entre em contato pelo e-mail{" "}
+                  Para exercer seus direitos ou esclarecer dúvidas sobre esta política, entre em contato pelo email{" "}
                   <a href={`mailto:${site.dpoEmail}`} className="text-primary underline hover:text-accent-dark">
                     {site.dpoEmail}
                   </a>

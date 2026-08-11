@@ -28,13 +28,13 @@ export const PROJECTS: ProjectCase[] = [
     serviceType: "Gerenciamento",
     segment: "Industrial",
     summary:
-      "Projeto estrutural e gerenciamento de obra para centro de distribuição de 45.000 m², com estrutura mista de aço e concreto pré-moldado.",
+      "Projeto estrutural e gerenciamento de obra para centro de distribuição de 45.000 m², com estrutura mista de aço e concreto moldado em fábrica.",
     image: "craneConstruction",
     gallery: ["craneConstruction", "steelStructure", "warehouseInterior"],
     challenge:
       "O cliente precisava colocar em operação um centro de distribuição de grande porte em uma janela de tempo apertada, ditada por contratos comerciais já assinados. O terreno exigia terraplenagem significativa e a estrutura precisava suportar racks de armazenagem de alta capacidade sem comprometer o cronograma.",
     solution:
-      "Desenvolvemos o projeto estrutural em sistema misto (aço e concreto pré-moldado), compatibilizado com os projetos complementares de instalações elétricas, prevenção e combate a incêndio e drenagem pluvial. Assumimos o gerenciamento da obra, com fiscalização técnica semanal, controle de cronograma físico-financeiro e coordenação direta com os empreiteiros de estrutura e cobertura.",
+      "Desenvolvemos o projeto estrutural em sistema misto (aço e concreto moldado em fábrica), compatibilizado com os projetos complementares de instalações elétricas, prevenção e combate a incêndio e drenagem pluvial. Assumimos o gerenciamento da obra, com fiscalização técnica semanal, controle de cronograma físico e financeiro e coordenação direta com os empreiteiros de estrutura e cobertura.",
     result:
       "A obra foi entregue dentro do prazo contratual, com 100% de conformidade nas vistorias dos órgãos de segurança contra incêndio. O acompanhamento técnico evitou dois retrabalhos identificados ainda na fase de projeto, reduzindo o risco de atraso na entrega final.",
     metrics: [
