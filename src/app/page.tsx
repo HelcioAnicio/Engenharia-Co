@@ -80,12 +80,8 @@ export default function HomePage() {
         </div>
         <Container className="relative py-20 sm:py-28 lg:py-32">
           <div className="max-w-3xl rounded-md border border-white/15 bg-white/10 p-8 shadow-2xl backdrop-blur-xl sm:p-10">
-            <span className="mb-6 inline-flex items-center gap-2 rounded-sm border border-accent/40 bg-accent/15 px-3 py-1.5 text-xs font-bold uppercase tracking-widest text-accent">
-              <FiShield aria-hidden />
-              Engenharia com responsabilidade técnica
-            </span>
             <h1 className="font-heading text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
-              Projetos de engenharia que saem do papel no prazo, na norma e no orçamento.
+              Projetos de engenharia que saem do papel no prazo.
             </h1>
             <p className="mt-6 max-w-2xl border-l-2 border-accent py-1 pl-5 text-lg leading-relaxed text-white/85">
               Da concepção ao &ldquo;as built&rdquo;, entregamos projetos, laudos e gerenciamento de obras com CREA
