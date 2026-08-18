@@ -22,6 +22,7 @@ export function PostCard({ post }: { post: BlogPost }) {
           alt={post.title}
           fill
           sourceWidth={800}
+          sizes="(min-width: 768px) 33vw, 100vw"
           className="object-cover transition-transform duration-500 group-hover:scale-105"
         />
       </div>

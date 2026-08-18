@@ -84,7 +84,15 @@ export default async function BlogPostPage(props: PageProps<"/blog/[slug]">) {
         <section className="py-4 sm:py-8">
           <Container>
             <div className="relative mx-auto h-72 max-w-3xl overflow-hidden border border-border sm:h-96">
-              <UnsplashImage photo={post.image} alt={post.title} fill sourceWidth={1400} priority className="object-cover" />
+              <UnsplashImage
+                photo={post.image}
+                alt={post.title}
+                fill
+                sourceWidth={1400}
+                priority
+                sizes="(min-width: 768px) 768px, 100vw"
+                className="object-cover"
+              />
             </div>
           </Container>
         </section>

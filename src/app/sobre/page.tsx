@@ -65,6 +65,7 @@ export default function SobrePage() {
                 alt="Equipe de engenharia em reunião técnica"
                 fill
                 sourceWidth={1200}
+                sizes="(min-width: 1024px) 50vw, 100vw"
                 className="object-cover"
               />
             </div>
@@ -110,6 +111,7 @@ export default function SobrePage() {
                 alt="Prancheta de projeto de engenharia com detalhamento técnico"
                 fill
                 sourceWidth={1200}
+                sizes="(min-width: 1024px) 50vw, 100vw"
                 className="object-cover"
               />
             </div>
@@ -142,7 +144,14 @@ export default function SobrePage() {
             {TEAM.map((member) => (
               <div key={member.name} className="overflow-hidden border border-border bg-white">
                 <div className="relative h-56">
-                  <UnsplashImage photo={member.photo} alt={member.name} fill sourceWidth={500} className="object-cover" />
+                  <UnsplashImage
+                    photo={member.photo}
+                    alt={member.name}
+                    fill
+                    sourceWidth={500}
+                    sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                    className="object-cover"
+                  />
                 </div>
                 <div className="p-5">
                   <h3 className="font-heading text-sm font-bold text-primary">{member.name}</h3>

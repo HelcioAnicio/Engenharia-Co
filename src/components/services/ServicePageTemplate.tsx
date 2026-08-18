@@ -30,7 +30,14 @@ export function ServicePageTemplate({ service }: { service: Service }) {
               </div>
             </div>
             <div className="relative h-72 overflow-hidden border border-border sm:h-96">
-              <UnsplashImage photo={service.image} alt={service.name} fill sourceWidth={1200} className="object-cover" />
+              <UnsplashImage
+                photo={service.image}
+                alt={service.name}
+                fill
+                sourceWidth={1200}
+                sizes="(min-width: 1024px) 50vw, 100vw"
+                className="object-cover"
+              />
             </div>
           </div>
         </Container>

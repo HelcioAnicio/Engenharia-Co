@@ -16,6 +16,7 @@ export function ProjectCard({ project }: { project: ProjectCase }) {
           alt={project.title}
           fill
           sourceWidth={900}
+          sizes="(min-width: 768px) 33vw, 100vw"
           className="object-cover transition-transform duration-500 group-hover:scale-105"
         />
         <Badge variant="dark" className="absolute left-4 top-4">
