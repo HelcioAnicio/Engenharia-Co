@@ -85,7 +85,14 @@ export default async function ProjectCasePage(props: PageProps<"/projetos/[slug]
                 key={photo + index}
                 className={`relative h-64 overflow-hidden border border-border ${index === 0 ? "sm:col-span-2 sm:h-96" : ""}`}
               >
-                <UnsplashImage photo={photo} alt={`${project.title}, imagem ${index + 1}`} fill sourceWidth={1000} className="object-cover" />
+                <UnsplashImage
+                  photo={photo}
+                  alt={`${project.title}, imagem ${index + 1}`}
+                  fill
+                  sourceWidth={1000}
+                  sizes={index === 0 ? "(min-width: 640px) 66vw, 100vw" : "(min-width: 640px) 33vw, 100vw"}
+                  className="object-cover"
+                />
               </div>
             ))}
           </div>

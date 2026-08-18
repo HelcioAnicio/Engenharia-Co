@@ -68,7 +68,7 @@ export default function HomePage() {
             muted
             loop
             playsInline
-            preload="auto"
+            preload="metadata"
             poster="/videos/hero-construction-poster.jpg"
           >
             <source src="/videos/hero-construction.webm" type="video/webm" />
@@ -183,6 +183,7 @@ export default function HomePage() {
                   alt="Projetos técnicos e pranchetas de engenharia sobre a mesa"
                   fill
                   sourceWidth={1200}
+                  sizes="(min-width: 1024px) 58vw, 100vw"
                   className="object-cover"
                 />
                 <div className="absolute bottom-4 left-4 flex items-center gap-2 border border-border bg-white/95 px-4 py-2 shadow-sm">

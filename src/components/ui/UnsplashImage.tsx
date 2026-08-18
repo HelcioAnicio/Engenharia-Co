@@ -31,7 +31,6 @@ export function UnsplashImage({
       alt={alt}
       className={className}
       onError={() => setFailed(true)}
-      unoptimized
       {...rest}
     />
   );
